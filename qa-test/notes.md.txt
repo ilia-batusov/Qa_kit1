@@ -1,0 +1,6 @@
+# Проверка создания и чтения заказа №10
+
+- Postman: POST http://localhost:8000/orders -> создан заказ id=10
+- Postman: GET http://localhost:8000/orders/10 -> 200 OK
+- DBeaver: SELECT * FROM orders WHERE id = 10; -> запись подтверждена
+- Артефакты: orders.postman_collection.json, check_orders.sql
